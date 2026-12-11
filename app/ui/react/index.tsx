@@ -4,6 +4,6 @@ import PluginApp from './PluginApp'
 ;(window as unknown as Record<string, unknown>)['__lyndrix_plugin_lyndrix_plugin_entity_registry'] = {
   PluginApp,
   pluginRoutes: [
-    { path: '/registry', label: 'Entity Registry', icon: 'fingerprint', sidebar_visible: true },
+    { path: '/registry', label: 'Entities', icon: 'fingerprint', sidebar_visible: true },
   ],
 }

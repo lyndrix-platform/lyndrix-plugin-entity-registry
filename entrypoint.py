@@ -89,8 +89,8 @@ TOPIC_OVERRIDE_ENDED = "maintenance:override_ended"
 
 manifest = ModuleManifest(
     id=PLUGIN_ID,
-    name="Entity Registry",
-    version="0.4.0",
+    name="Entities",
+    version="0.4.1",
     description=(
         "Stable UUIDs for every configuration item. Reconciles identities across "
         "plugins (IaC, Server Manager, Monitoring, ITSM) so a renamed host keeps its id."
@@ -105,7 +105,7 @@ manifest = ModuleManifest(
     react_ui=True,
     i18n_namespace="entity_registry",
     react_routes=[
-        {"path": "/registry", "label": "Entity Registry", "icon": "fingerprint",
+        {"path": "/registry", "label": "Entities", "icon": "fingerprint",
          "sidebar_visible": True},
     ],
     permissions={

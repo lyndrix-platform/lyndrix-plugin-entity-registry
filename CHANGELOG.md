@@ -4,6 +4,12 @@ All notable changes to this plugin are documented here. The format follows
 [Keep a Changelog](https://keepachangelog.com/en/1.1.0/); versions follow the
 manifest `version` and the matching git tag.
 
+## [0.4.1] - 2026-12-11
+
+### Changed
+- The plugin and its navigation entry are now called **Entities** (before: "Entity Registry"); no functional or
+  data changes.
+
 ## [0.4.0] - 2026-11-15
 
 Security audit 2026-11. Minimum core unchanged.
